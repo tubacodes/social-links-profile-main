@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/yourusername/social-links-profile)
-- Live Site URL: [Live Demo](https://yourusername.github.io/social-links-profile)
+- Solution URL: [GitHub Repository](https://github.com/tubacodes/social-links-profile-main)
+- Live Site URL: [Live Demo](https://tubacodes.github.io/social-links-profile-main/)
 
 ## My process
 
@@ -64,7 +64,6 @@ Fullstack, MDN docs and google.
 
 ## Author
 Tuba Hussain.
-Github: 
 
 
 
